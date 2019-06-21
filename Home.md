@@ -3,7 +3,7 @@
 ## Table of Content
 1. [Introduction to Arduino Core](https://github.com/animeshsrivastava24/Arduino-Core-Documentation/wiki/1.-Introduction-to-Arduino-Core)
 
-2. Source file and building process.
+2. Introduction to Source files and the Building Process.
 
 3. Custom Core Design JSON File Creation
 
