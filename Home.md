@@ -1,4 +1,5 @@
 # Welcome to the Arduino-Core-Documentation wiki!
+![](https://img.shields.io/badge/Documentation-Draft%20Version-brightgreen.svg)
 
 ## Table of Content
 1. [Introduction to Arduino Core](https://github.com/animeshsrivastava24/Arduino-Core-Documentation/wiki/1.-Introduction-to-Arduino-Core)
